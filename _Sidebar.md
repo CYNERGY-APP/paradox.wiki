@@ -1,7 +1,7 @@
 **paradox wiki**
 
 - [Home](Home)
-- [Getting Started](Getting-Started)
+- [Getting Started](Getting%E2%80%90Started)
 - [Usage](Usage)
 - [FAQ](FAQ)
 - [Contributing](Contributing)
