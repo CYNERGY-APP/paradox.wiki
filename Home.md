@@ -16,7 +16,7 @@ The README describes the current stage as an MVP: parsing, graph representation 
 
 ## Wiki pages
 
-- [Getting Started](Getting-Started): install and run paradox, with `make` or with Docker Compose.
+- [Getting Started](Getting%E2%80%90Started): install and run paradox, with `make` or with Docker Compose.
 - [Usage](Usage): create a project, run an analysis and read the results.
 - [FAQ](FAQ): common questions about setup, providers, results and contributing.
 - [Contributing](Contributing): how to report bugs, suggest features and open pull requests.
